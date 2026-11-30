@@ -5,10 +5,9 @@
 </p>
 
 <p align="center">
-  Final year software engineering student focused on AI engineering and computer systems. I care about how things actually work down to the bedrock, and why they exist the way they do.<br><br>
-  Mostly spending my time sharpening my CS and ML theory, going both broad and deep by building useful projects and seeing where they break. Outside that, I edit video and motion graphics for fun, and read a lot of science and philosophy.
+  Final-year software engineering student focused on AI engineering and computer systems. I care about how things actually work down to the bedrock, and why they exist the way they do.<br><br>
+  Right now I'm mostly trying to broaden and deepen my CS and ML theory by building useful projects and seeing how they break. Other than that, I edit video and motion graphics for fun, and actively explore, read, and write about science and philosophy.
 </p>
-
 
 ---
 

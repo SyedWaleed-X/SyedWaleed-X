@@ -13,6 +13,15 @@
 
 ### KinetixHTML: a video editor where an edit is code
 
+<a href="https://github.com/SyedWaleed-X/kinetix-html/blob/main/docs/media/astronaut.mp4">
+  <img src="media/astronaut.webp" width="100%" alt="Before and after: a raw Space Station interview on the left, and on the right the same seconds as a paper cut-out film made with KinetixHTML">
+</a>
+
+<p align="center"><sub><b>Raw clip on the left, the edit on the right.</b>
+<a href="https://github.com/SyedWaleed-X/kinetix-html/blob/main/docs/media/astronaut.mp4"><b>▶ Watch all 35 seconds with sound</b></a><br>
+Footage: NASA, public domain; no endorsement implied. Lines are joined from different answers.
+<a href="https://github.com/SyedWaleed-X/kinetix-html/blob/main/docs/media/CREDITS.md">Credits</a></sub></p>
+
 <a href="https://github.com/SyedWaleed-X/kinetix-html">
   <img src="media/burn.webp" width="100%" alt="LET THE WORLD BURN, an anime edit made with KinetixHTML: the sung words LET IT ALL BURN land on their beats, the Colossal Titan burns, and a figure turns to ash">
 </a>
@@ -23,7 +32,7 @@
 I wanted AI agents to be able to edit video properly, so I built an editor for it. An edit is
 a web page, the GPU renders it, and an agent can cut, look at the frames, fix what's wrong and
 export, all on your own machine. People use the same thing through a normal editing interface.
-The clip above was made with it.
+Both clips above were made with it.
 
 | Measured on one RTX 3060 | |
 |---|---|
